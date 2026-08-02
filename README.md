@@ -137,5 +137,5 @@ ai-network-monitor/
 
 ## Author
 
-Built by [Your Name] — aspiring Network Engineer.
-[LinkedIn](#) · [Email](#)
+Built by Sourabh Mane — aspiring Network Engineer.
+www.linkedin.com/in/sourabhmane · saurabhmane2525@gmail.com
