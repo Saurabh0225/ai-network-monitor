@@ -4,7 +4,7 @@ A lightweight network monitoring tool that collects live latency data, uses
 machine learning to detect anomalies, and generates an AI-written engineering
 review of the results — built to demonstrate core networking fundamentals
 alongside automation and applied AI, the combination most entry-level
-network engineering roles are now screening for.
+network engineering roles are now screening for
 
 ![Network Health Chart](network_health_chart.png)
 
